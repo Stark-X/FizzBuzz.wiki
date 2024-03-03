@@ -6,7 +6,7 @@
     - fork this repo
     - init the python env (or do it before the workshop)
     - start programming
-4. Add requirement `whizz` - 15 mins
+4. Add requirement `whizz` and `FizzBuzz in the string` - 15 mins
     - make 
 5. Introducing TDD - 10 mihs
     1. Tasking
