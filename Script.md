@@ -7,7 +7,7 @@
     - init the python env (or do it before the workshop)
     - start programming
 4. Add requirement `whizz` and `FizzBuzz in the string` - 15 mins
-    - make 
+    - participant coding
 5. Introducing TDD - 10 mihs
     1. Tasking
     2. Run test
